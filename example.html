@@ -1,0 +1,77 @@
+<html>
+    <head>
+    <title>DOM Workout lessons</title>
+</head>
+<body>    
+    <center>
+    <h1 id="h1">Hello World</h1>
+    <button onclick="eg()">Change</button>
+<hr>
+   <table>
+       <tr><th> <h2>Add 2 numbers:</h2></th></tr>
+       <tr><th><input id="n1" /></th>
+            <th>+</th>
+            <th><input id="n2" /></th>
+            <th> = </th><th></th><th><p id="result">Result</p></th><td></td>
+        </tr>
+        <tr><th></th>  </tr>
+        <tr>
+            <th><button onclick="add()">Add</button></th>
+            <th><button onclick="subtract()">Subtract</button></th>
+            <th><button onclick="Multiply()">Multiply</button></th>
+            <th><button onclick="Divide()">Divide</button></th><th></th>
+            <th><button onclick="Modulus()">Modulus</button></th>
+        </tr>
+    </table>
+
+            <script>
+            var h1 = document.getElementById("h1");
+            console.log(h1.textContent);
+
+            function eg() {
+                h1.textContent = "Bye bye see you ";
+                console.log("button clicked bye");
+            }
+
+            var n1 = document.getElementById("n1");
+            var n2 = document.getElementById("n2");
+            var result = document.getElementById("result");
+            function add() {
+                var n1value = Number(n1.value);
+                var n2value = Number(n2.value);
+                var total = n1value + n2value;
+                result.textContent = total;
+                console.log(total);
+            }
+            function subtract() {
+                var n1value = Number(n1.value);
+                var n2value = Number(n2.value);
+                var total = n1value - n2value;
+                result.textContent = total;
+                console.log(total);
+            }
+            function Multiply() {
+                var n1value = Number(n1.value);
+                var n2value = Number(n2.value);
+                var total = n1value * n2value;
+                result.textContent = total;
+                console.log(total);
+            }
+            function Divide() {
+                var n1value = Number(n1.value);
+                var n2value = Number(n2.value);
+                var total = n1value / n2value;
+                result.textContent = total;
+                console.log(total);
+            }
+            function Modulus() {
+                var n1value = Number(n1.value);
+                var n2value = Number(n2.value);
+                var total = n1value % n2value;
+                result.textContent = total;
+                console.log(total);
+            }
+        
+            </script>
+    </body>
+</html>
